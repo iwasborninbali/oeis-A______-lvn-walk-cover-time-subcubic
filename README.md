@@ -3,7 +3,7 @@
 <!-- oeis-status:begin -->
 **OEIS status: not submitted; no A-number yet** (lab registry, 29 Nov 2026).
 
-- A______, least-visited-neighbour walk, worst first-cover time on connected subcubic graphs: **verified** (2026-11-13: verified: independent ChatGPT recount to n = 12, rerun by the guide). Certificate: complete.
+- A______, least-visited-neighbour walk, worst first-cover time on connected subcubic graphs: **verified** (2026-11-29: literature search (LITERATURE-SEARCH.md): partly-known. The walk is Node Counting / LFV-v (Koenig 2010 open problem; Koenig, Szymanski and Liu 2001; Akash et al. 2017); the tables of exact val). Certificate: complete.
 
 Rules and the full registry: [athanor-oeis](https://github.com/iwasborninbali/athanor-oeis/blob/main/REGISTRY.md).
 <!-- oeis-status:end -->
