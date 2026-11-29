@@ -26,3 +26,36 @@ Prior literature was identified and assessed in the source `solution/result.md` 
 - [Wagner, Lindenbaum and Bruckstein (1998)](https://freddy.cs.technion.ac.il/wp-content/uploads/2018/01/Efficiently-searching-a-graph-by-a-smell-oriented-vertex.pdf) analyze a different label-update walk; [Yanovski, Wagner and Bruckstein (2003)](https://freddy.cs.technion.ac.il/wp-content/uploads/2018/02/A-Distributed-Ant-Algorithm-for.pdf) analyze cyclic next-exit pointers, not this vertex rule.
 
 The original catalogue and finite table, and the separately authored audit, are lab work dated 2026-11-11. No earlier source for these exact maxima is claimed to have been ruled out. Terms beyond n=12 have not been computed.
+
+## Literature search of 29 November 2026 (`athanor-oeis/LITERATURE-SEARCH.md`)
+
+One search for the four walk sequences (this repository and its three companions).
+
+**Claim sheet.** The walk that always moves to a least-visited neighbour, ties broken by an adversary; exact worst
+cases on small graphs: first-cover time on connected subcubic graphs (n = 1..12), largest counter before cover (same
+class), first-cover time on subcubic trees, first-cover time on cubic graphs (2n = 4..12). Fingerprints: the four
+runs of terms. Sentinels (withheld from the agent): Akash et al., JGAA 21 (2017); Koenig, COLT 2010; Koenig and
+Szymanski (1999); Koenig, Szymanski and Liu (2001).
+
+**Passes.** (1) A ChatGPT agent, blind brief: `prior-art/2026-11-29-chatgpt/` (`REPORT.md` verbatim;
+`IDENTIFIERS.md`: 21 identifiers, 18 resolve; the misses are pages that refuse scripts). It found all four
+sentinels (its F6, F8, F4, F5) under the names Node Counting and LFV-v. (2) The guide: 19 queries,
+`prior-art/2026-11-29-guide/`; the OEIS has none of the four runs.
+
+**Findings.** Known to us before (see above): the open problem of Koenig (2010) on the cover time of Node Counting
+on undirected graphs of bounded degree, and the lower-bound constructions of Akash et al. for LFV-v. From the
+agent, not opened by the guide (reports): Maftuleac et al., arXiv:1410.2295 (the 2014 precursor of Akash et al.;
+the identifier resolves); antecedents in statistical physics under the name self-repelling walk (1984, 1993);
+an online answer of 2017 claiming a linear bound on the largest counter, which contradicts published examples and
+is not a result; a note that the argument for the quadratic counter bound (Theorem 5 of Akash et al.) deserves a
+careful reading. The agent found no table of exact worst cases for small graphs.
+
+**Verdict: `partly-known`.** The walk and the question are established; the four tables of exact values:
+`not-found` in the sources and queries listed, as of 29 Nov 2026.
+
+**What follows.** The sequences with twelve terms can be submitted as new entries, one at a time, with references
+to Koenig (2010), Koenig, Szymanski and Liu (2001) and Akash et al. (2017), under the literature's names (Node
+Counting, LFV-v). The cubic sequence has five terms and waits for more.
+
+**Limits.** Google Scholar, Semantic Scholar and MathSciNet not reached; robotics proceedings were searched through
+indexes only; Chinese and Japanese literature not searched.
